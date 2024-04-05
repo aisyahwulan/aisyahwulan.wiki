@@ -1,4 +1,4 @@
-# Algoritma enghitung nilai rata-rata mahasiswa
+# Algoritma menghitung nilai rata-rata mahasiswa
 1. Mulai
 2. Masukkan inputan
   a. NIM mahasiswa
